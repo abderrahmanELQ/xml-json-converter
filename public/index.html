@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML JSON Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<main class="container">
+
+    <header>
+        <h1>XML <span>↔</span> JSON</h1>
+        <p>A simple converter with XSD validation.</p>
+    </header>
+
+    <section class="schema-section">
+        <label for="xsd">XSD Schema</label>
+        <textarea id="xsd" placeholder="Paste your XSD schema here..."></textarea>
+    </section>
+
+    <section class="converters">
+
+        <div class="panel">
+            <h2>XML to JSON</h2>
+
+            <label for="xml">XML Input</label>
+            <textarea id="xml" placeholder="Paste XML here..."></textarea>
+
+            <button id="toJson">Convert to JSON →</button>
+
+            <label>JSON Output</label>
+            <pre id="jsonResult">Your result will appear here...</pre>
+        </div>
+
+        <div class="panel">
+            <h2>JSON to XML</h2>
+
+            <label for="json">JSON Input</label>
+            <textarea id="json" placeholder="Paste JSON here..."></textarea>
+
+            <button id="toXml">Convert to XML →</button>
+
+            <label>XML Output</label>
+            <pre id="xmlResult">Your result will appear here...</pre>
+        </div>
+
+    </section>
+
+    <footer>
+        XML JSON Converter · Node.js
+    </footer>
+
+</main>
+
+</body>
+</html>
